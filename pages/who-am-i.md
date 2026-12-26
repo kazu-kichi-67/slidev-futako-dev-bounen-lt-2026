@@ -16,10 +16,15 @@ hideInToc: true
 <br>
 
 - <mdi-account-circle /> **Name** - kazu_kichi_67
-- <carbon-book /> **Language** - Java (, Kotlin, Swift, PHP, C++)
-- <carbon-bookmark /> **Skill** - Registered Scrum Master
-- <carbon-bar /> **Hobby** - フットサル, スノボ, 爬虫類, キャンプ, サウナ, ウイスキー, クラフトビール
-- <carbon-activity /> **Interest** - Agile, DDD, Architecture, etc..
+- <carbon-roadmap /> **Job** - 事業会社でTechPdMやってます
+- <carbon-bar /> **Hobby** - キャンプ
+- <carbon-activity /> **Interest** - 瞑想, 英語, マインドフルネス etc..
+- <carbon-book /> **Language** - Duolingoで英語学習者の上位<span v-mark.circle.orange>1%</span>(2026年実績)
 
 </div>
+</div>
+
+<div class="flex justify-center items-start gap-8 mt-2">
+  <img src="/duolingo2025.jpeg" class="h-44 w-auto" />
+  <img src="/duolingo2026.jpeg" class="h-44 w-auto" />
 </div>
